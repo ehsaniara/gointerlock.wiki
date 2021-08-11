@@ -1,5 +1,5 @@
 # goInterLock 
-![Go Interval Lock](material/gointerlock_bg.png)
+![Go Interval Lock](https://github.com/ehsaniara/gointerlock/blob/main/material/gointerlock_bg.png?raw=true)
 
 _known as: ⏰ Interval (Cron / Job / Task / Scheduler) Golang Distributed Lock ⏱️_
 
@@ -36,9 +36,9 @@ if err != nil {
 ```
 
 ### Examples
-[**Basic Local Task:**](example/basicLocal/main.go) Simple Task Interval (Single App).
+[**Basic Local Task:**](https://github.com/ehsaniara/gointerlock/blob/main/example/basicLocal/main.go) Simple Task Interval (Single App).
 
-[**Application Cache:**](./example/applicationCache/main.go) An example of periodically cached value update on http server.
+[**Application Cache:**](https://github.com/ehsaniara/gointerlock/blob/main/example/applicationCache/main.go) An example of periodically cached value update on http server.
 
 ------
 # Distributed Mode (Scaled Up)
@@ -105,7 +105,7 @@ if err != nil {
 
 ### Examples
 
-[**Basic Distributed Task:**](example/redis/basic/main.go) Simple Task Interval with Redis Lock.
+[**Basic Distributed Task:**](https://github.com/ehsaniara/gointerlock/blob/main/example/redis/basic/main.go) Simple Task Interval with Redis Lock.
 
 -----
 
@@ -135,7 +135,7 @@ func myJob() {
 	fmt.Println(time.Now(), " - called")
 }
 ```
-Note: you can get the docker-compose file from [AWS DynamoDB Docker compose](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) or you can get it from: [docker-compose.yml](./example/awsDynamoDb/docker-compose.yml).
+Note: you can get the docker-compose file from [AWS DynamoDB Docker compose](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.DownloadingAndRunning.html) or you can get it from: [docker-compose.yml](https://github.com/ehsaniara/gointerlock/blob/main/example/awsDynamoDb/docker-compose.yml).
 
 ### Using AWS Profile
 
@@ -155,4 +155,4 @@ if err != nil {
 ```
 ### Examples
 
-[**Basic Distributed Task:**](example/awsDynamoDb/main.go) Simple Task Interval with DynamoDb Lock.
+[**Basic Distributed Task:**](https://github.com/ehsaniara/gointerlock/blob/main/example/awsDynamoDb/main.go) Simple Task Interval with DynamoDb Lock.
